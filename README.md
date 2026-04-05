@@ -1,3 +1,3 @@
 # Teatro MVD Catalog Data
 
-Este repositorio publica el archivo `teatro-montevideo-shows.json` para consumo desde apps cliente.
+Repositorio público con el archivo `teatro-montevideo-shows.json` para consumo desde la app.
