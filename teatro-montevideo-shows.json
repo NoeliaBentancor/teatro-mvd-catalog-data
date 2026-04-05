@@ -1,0 +1,1442 @@
+{
+  "generatedAt": "2026-04-04T22:32:45Z",
+  "sources": [
+    "cartelera.montevideo.com.uy",
+    "teatrosolis.org.uy"
+  ],
+  "total": 61,
+  "countsBySource": {
+    "cartelera.montevideo.com.uy": 54,
+    "teatrosolis.org.uy": 7
+  },
+  "shows": [
+    {
+      "id": "33158",
+      "title": "Solo llamé para decirte que te amo",
+      "description": "La historia gira en torno a Patricia, quien vive con sus dos hijos, su madre, su hermana y la novia de uno de los hijos. Con mucho trabajo, Patricia lleva la casa adelante. Pero recibirá un llamado que cambiará su vida para siempre. Una comedia sobre el rol de cada uno en la familia y los vínculos que generamos. Funciones: sábados 28 de marzo, 4, 11 y 25 de abril a las 20:00 horas - La Gringa Teatro (Av. 18 de Julio 1236 - Galería de las Américas).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "La Gringa Teatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33158",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40119.jpg",
+      "director": "Álvaro Correa",
+      "actors": [
+        "Virginia Marchetti",
+        "Álvaro Pozzolo",
+        "Beatriz Legorburu",
+        "Yamila Barzi",
+        "Nicolás Dos Santos",
+        "Amparo Zunín",
+        "Agustín Siniscalchi"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:00",
+        "Sábado 11 de Abril 20:00",
+        "Sábado 25 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "32250",
+      "title": "El divorcio",
+      "description": "El divorcio plantea una cena entre dos parejas de amigos, una de ellas - que viene de remontar la relación tras varios meses de separación - comparte con la otra los secretos de una famosa \"terapia\" que utilizaron para lograr su reconciliación. \"Transformar el hastío en amor\" es el objetivo de esta terapia no convencional. Sonreír y reflexionar, ser amables y contar hasta 10 antes de decir lo que se piensa son algunos de los fundamentos. Todo indicaría que es un método de probada eficacia... el punto es que no todas las parejas son iguales... a partir de aquí se sucede un sinfín de situaciones con mucho humor. Funciones: sábados 22:00 horas – La Gringa Teatro (Galería De Las Américas – Av. 18 de Julio 1236).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "La Gringa Teatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32250",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/39012.jpg",
+      "director": "Álvaro Correa",
+      "actors": [
+        "Virginia Marchetti",
+        "Virginia Ramos",
+        "Juan Gamero",
+        "Javier Mas"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 22:00",
+        "Sábado 11 de Abril 22:00",
+        "Sábado 18 de Abril 22:00",
+        "Sábado 25 de Abril 22:00"
+      ]
+    },
+    {
+      "id": "33609",
+      "title": "A 20 de novembro",
+      "description": "En “A 20 de Novembro”, el autor Lars Norén da voz a Sebastian Bosse, un joven de 18 años, dispuesto a asaltar su escuela, impulsado por el instinto de cometer una masacre. Este monólogo se basa en un hecho real ocurrido en Emsdetten, Alemania, el 20 de noviembre de 2006. En el texto, a medio camino entre un manifiesto y un soliloquio, Sebastian desarrolla una teoría política para justificar lo que está dispuesto a hacer, a la vez que revela sus heridas más íntimas. Funciones: viernes 10 y sábado 11 de abril 21:00 horas. Teatro Mandrágora (Barrios Amorín 1312).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Mandrágora",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33609",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40549.jpg",
+      "director": "Rodrigo Aleixo",
+      "schedules": [
+        "Viernes 10 de Abril 21:00",
+        "Sábado 11 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "33595",
+      "title": "A media luz el corazón - Tango teatro",
+      "description": "A media luz el corazón - Tango Teatro homenajea a los artistas ambulantes que recorrían pueblos y ciudades, llevando su arte popular, el tango, en tiempos no tan lejanos. En el marco de una historia de amor, atraviesa distintos estados y emociones entre dos personajes: una cantante y un guitarrista, “los últimos románticos” o quizás “los primeros tristes” pero esperanzados, sin perder la ilusión de la salvación por el arte. La obra incluye tangos clásicos y otros inéditos con letra de Luis Vidal Giorgi, y música original de Sergio Fernández Cabrera. Funciones: viernes 10 de abril 20:30 horas (estreno), sábados de abril 20:30 horas y domingos de abril 19:00 horas.",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Espacio Teatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33595",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40534.jpg",
+      "director": "Luis Vidal Giorgi",
+      "actors": [
+        "Carmen Morán",
+        "Sergio Fernández Cabrera"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 20:30",
+        "Sábado 11 de Abril 20:30",
+        "Domingo 12 de Abril 19:00",
+        "Sábado 18 de Abril 20:30",
+        "Domingo 19 de Abril 19:00",
+        "Sábado 25 de Abril 20:30",
+        "Domingo 26 de Abril 19:00"
+      ]
+    },
+    {
+      "id": "33522",
+      "title": "Antígona",
+      "description": "La guerra que ha asolado Tebas acaba cuando los hermanos Polinices y Eteocles, hijos de Edipo y enfrentados por el trono, se dan muerte el uno al otro. Creonte es ahora la nueva dirigente. Su primer edicto para sellar la paz es enterrar a Eteocles con todos los honores y dejar a Polinices, declarado traidor por cargar contra la ciudad que lo vio nacer, insepulto en el campo de batalla a merced de las fieras salvajes. Antígona, hermana de ambos, sobrina de Creonte y prometida de su hijo Hemón, se niega a obedecer el edicto en nombre de la leyes inmemoriales y no escritas por la que, supuestamente, los seres humanos somos capaces de diferenciar el bien del mal. A más de dos mil años de su escritura, la tragedia de Sófocles vuelve como una obra incómodamente actual, en versión de la Comedia Nacional bajo la dirección del español Miguel del Arco. Funciones: martes a sábados 20:00 - domingos 19:00 horas - Teatro Solís.",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "Teatro Solís",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33522",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40429.jpg",
+      "director": "Miguel Del Arco",
+      "actors": [
+        "Diego Arbelo",
+        "Natalia Chiarelli",
+        "Fernando Dianesi",
+        "Joel Fazzi",
+        "Mario Ferreira",
+        "Mauricio González",
+        "Gabriel Hermano",
+        "Sofía Lara",
+        "Rosario Martínez",
+        "Luis Martínez",
+        "Mané Pérez",
+        "Lucía Sommer",
+        "Alejandra Wolff",
+        "Florencia Zabaleta"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:00",
+        "Domingo 5 de Abril 19:00",
+        "Martes 7 de Abril 20:00",
+        "Miércoles 8 de Abril 20:00",
+        "Jueves 9 de Abril 20:00",
+        "Viernes 10 de Abril 20:00",
+        "Sábado 11 de Abril 20:00",
+        "Domingo 12 de Abril 19:00",
+        "Jueves 16 de Abril 20:00",
+        "Viernes 17 de Abril 20:00",
+        "Sábado 18 de Abril 20:00",
+        "Domingo 19 de Abril 19:00",
+        "Miércoles 22 de Abril 20:00",
+        "Jueves 23 de Abril 20:00",
+        "Sábado 25 de Abril 20:00",
+        "Domingo 26 de Abril 19:00"
+      ]
+    },
+    {
+      "id": "32881",
+      "title": "Baile de huesos",
+      "description": "Baile de huesos es la historia de cuatro personas que se encuentran con la muerte. Pero no es la historia de todos ellos, sino la particular, la de cada uno, la vida secreta que acude a tu mente cuando cierras los ojos en la soledad de la noche y te enfrenta con toda su crudeza… o con toda su piedad. Baile de huesos es la historia de cuatro personas que viven de espaldas a sus sueños, o de espaldas a su realidad, aplastados por una montaña de frustraciones que, cuidadosamente, y a lo largo de muchos años, han levantado grano a grano, piedra a piedra. Baile de huesos es la historia de cuatro personas que ansían vivir, o que ansían morir. Y la muerte ha venido para llevárselos… ¿o no? Funciones: lunes 20:30 horas - La Cretina (Soriano 1236).",
+      "date": "2026-04-06T20:00:00-03:00",
+      "venue": "La Cretina",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32881",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/39801.jpg",
+      "director": "Franco Balestrino Centeno",
+      "actors": [
+        "Fernando Amaral",
+        "Mario Erramuspe",
+        "Gabriela Quartino",
+        "Melisa Artucio",
+        "Fabiana Sánchez"
+      ],
+      "schedules": [
+        "Lunes 6 de Abril 20:30",
+        "Lunes 13 de Abril 20:30"
+      ]
+    },
+    {
+      "id": "30853",
+      "title": "Birdland",
+      "description": "Birdland , obra de Simon Stephens que estrenó en el Royal Court en 2014, cuenta la historia de Paul, un rockstar terminando una gira mundial. Agotado, drogado y desquiciado, Paul está al borde de una crisis que amenaza la banda y su sanidad. La obra transcurre en Moscú, Berlín, París, Londres y está inspirada en los clásicos cuentos de rock and roll, exceso y autodestrucción. Funciones: martes 20:00 horas del 17 de marzo al 7 de abril - Estudio Verdi, Sala Verdi (Soriano 914).",
+      "date": "2026-04-07T20:00:00-03:00",
+      "venue": "Sala Verdi",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30853",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40470.jpg",
+      "director": "Fletcher Griss",
+      "actors": [
+        "Altez Rius",
+        "Bovino Hernández",
+        "Gini Cami",
+        "Inzaurralde Stancov",
+        "Pazos Lorenzo"
+      ],
+      "schedules": [
+        "Martes 7 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "33480",
+      "title": "Buenas palabras",
+      "description": "Con dirección de Rita Terranova y música original de Martín Bianchedi, el actor argentino Arturo Puig propone Buenas palabras, una antología que apunta a la emoción y el humor a través de textos (poemas, letras de canciones, fragmentos teatrales, relatos, cartas), que marcaron su vida y su carrera. En base a un colorido y dinámico recorrido de recuerdos y reflexiones personales sobre la vida y el teatro, propone vislumbrar de algún modo la condición humana. Función Montevideo: viernes 22 de mayo 20:00 horas - Teatro El Galpón Sala César Campodónico (Av. 18 de Julio 1618) / Función Punta del Este: sábado 23 de mayo 21:00 horas - Enjoy Punta del Este.",
+      "date": "2026-05-22T20:00:00-03:00",
+      "venue": "El Galpón - Sala César Campodónico",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33480",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40361.jpg",
+      "director": "Rita Terranova",
+      "actors": [
+        "Arturo Puig"
+      ],
+      "schedules": [
+        "Viernes 22 de Mayo 20:00",
+        "Sábado 23 de Mayo 21:00"
+      ]
+    },
+    {
+      "id": "33613",
+      "title": "Circo Fantasy",
+      "description": "Un espectáculo para toda la familia, donde la magia, la emoción y la adrenalina se combinan en cada instante. Sobre la pista, acróbatas y artistas desafían los límites de lo posible con números llenos de precisión, riesgo y belleza. Y como uno de los grandes momentos de la noche, el imponente Globo de la Muerte con 5 motos en simultáneo, una hazaña extrema que eleva la intensidad y deja al público sin aliento. Además también se puede recorrer un zoológico temático (son réplicas no animales), lleno de aventura, fantasía y sorpresas, ideal para que toda la familia continúe disfrutando antes o después de la función. Funciones: lunes a viernes 20:30 horas, sábados y vacaciones 15:00, 18:00 y 20:30 horas, domingos 11:00, 15:00 y 18:00 horas - Av. Giannattasio frente al Geant.",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "Av. Giannattasio frente al Geant",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33613",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40556.jpg",
+      "schedules": [
+        "Sábado 4 de Abril 15:00 - 18:00 - 20:30",
+        "Domingo 5 de Abril 11:00 - 15:00 - 18:00",
+        "Lunes 6 de Abril 20:30",
+        "Martes 7 de Abril 20:30",
+        "Miércoles 8 de Abril 20:30",
+        "Jueves 9 de Abril 20:30",
+        "Viernes 10 de Abril 20:30",
+        "Sábado 11 de Abril 15:00 - 18:00 - 20:30",
+        "Domingo 12 de Abril 11:00 - 15:00 - 18:00"
+      ]
+    },
+    {
+      "id": "32266",
+      "title": "Como te mueras te mato",
+      "description": "Seis personas se reúnen para la lectura de un testamento. Cada uno guarda un gran secreto que será develado a lo largo de la reunión. Un familiar millonario ha muerto y ha dejado una gran fortuna, pero solo uno será el heredero. ¿Quién? Comedia de intriga y misterio, donde no faltan las situaciones de suspenso y acción. Funciones: sábados 21:00 horas, domingos 12, 19 y 26 de abril 19:00 horas - Teatro de la Candela (José Ellauri 308).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Teatro de la Candela",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32266",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/39033.jpg",
+      "director": "Rafael Pence",
+      "actors": [
+        "Carolina Taranto",
+        "Nacho Duarte",
+        "Diego González Savoia",
+        "Laura Ruggiero",
+        "Federico Gelpi",
+        "Ornella Cattaneo",
+        "Mateo Souza de Marzi"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Domingo 12 de Abril 19:00",
+        "Domingo 19 de Abril 19:00",
+        "Sábado 25 de Abril 21:00",
+        "Domingo 26 de Abril 19:00",
+        "Sábado 2 de Mayo 21:00",
+        "Sábado 9 de Mayo 21:00",
+        "Sábado 16 de Mayo 21:00",
+        "Sábado 23 de Mayo 21:00",
+        "Sábado 30 de Mayo 21:00",
+        "Sábado 6 de Junio 21:00",
+        "Sábado 13 de Junio 21:00",
+        "Sábado 20 de Junio 21:00",
+        "Sábado 27 de Junio 21:00"
+      ]
+    },
+    {
+      "id": "33593",
+      "title": "Confesiones de una astróloga",
+      "description": "Predicciones 2026, relatos personales, interacción con el público, lectura zodiacal colectiva. Cierre con magia, amuletos, cofres y energía de piedras. Un espectáculo vivo, íntimo, profundo, pensado para quienes buscan algo más que entretenimiento: buscan transformación.",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Centro Cultural Rex - Tarariras",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33593",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40530.jpg",
+      "schedules": [
+        "Viernes 10 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "33635",
+      "title": "Culpable hasta las tangas",
+      "description": "Un consultorio, una psicóloga no muy psicóloga, dos parejas disparejas. Todos tratan de reconstruir sus vidas. Dicen que luego del caos viene la calma... ¿estas parejas lo lograran? Funciones: domingos de abril 19:30 horas - Espacio Finisterre (Pablo de María 916).",
+      "date": "2026-04-05T20:00:00-03:00",
+      "venue": "Espacio Finisterre 916",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33635",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40594.jpg",
+      "director": "Jimena Romero",
+      "actors": [
+        "Bettyna Bernache",
+        "Adriana Martínez",
+        "Evangélica Parrilla",
+        "Martín Fontanabona",
+        "Julio lach"
+      ],
+      "schedules": [
+        "Domingo 5 de Abril 19:30",
+        "Domingo 12 de Abril 19:30",
+        "Domingo 19 de Abril 19:30",
+        "Domingo 26 de Abril 19:30"
+      ]
+    },
+    {
+      "id": "29923",
+      "title": "Cyrano de más acá",
+      "description": "Una comedia muy divertida y romántica para toda la familia, donde entran en juego la confianza en sí mismo, la amistad, los valores y por supuesto... el amor. Una historia en la que las cosas que realmente valen, cobran importancia. Nominada a los premios Florencio como mejor espectáculo, dirección y actor. Funciones: sábados 16:00 horas - La Gringa Teatro (Av. 18 de Julio 1236 – Galería de las Américas).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "La Gringa Teatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?29923",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40575.jpg",
+      "director": "Virginia Marchetti",
+      "actors": [
+        "Franco Balestrino Centeno",
+        "Julieta Conde Berthier",
+        "Pedro Porciúncula",
+        "Cecilia Lede"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 16:00",
+        "Sábado 11 de Abril 16:00",
+        "Sábado 18 de Abril 16:00",
+        "Sábado 25 de Abril 16:00"
+      ]
+    },
+    {
+      "id": "33610",
+      "title": "Código rojo",
+      "description": "Cuatro divertidos personajes exploran la vida en pareja de una manera cómica y entretenida en distintas microobras de comedias. Funciones: miércoles 1° y 29 de abril 21:30 horas - Espacio Finisterre 916 (Pablo de María 916).",
+      "date": "2026-04-29T20:00:00-03:00",
+      "venue": "Espacio Finisterre 916",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33610",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40550.jpg",
+      "actors": [
+        "Marcelo Falcón",
+        "Martín Hernández",
+        "Natalia Vega",
+        "Josías Sánchez"
+      ],
+      "schedules": [
+        "Miércoles 29 de Abril 21:30"
+      ]
+    },
+    {
+      "id": "33543",
+      "title": "Déjate lo boluda que te queda regio",
+      "description": "Una mujer revisa su historia con humor, ironía y una memoria afilada. Entre recuerdos familiares, frases heredadas y escenas cotidianas, reconstruye la educación sentimental que marcó su manera de amar, de callar y de entender el mundo. Una obra sobre lo que se hereda, sobre lo que se repite, y sobre el momento exacto en que alguien decide mirar su propia historia de frente. Funciones: sábado 28 de marzo 21:00 horas y viernes de abril 21:00 horas - Alejandría Café de las Artes (Gaboto 1384).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Alejandría Café de las Artes",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33543",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40458.jpg",
+      "director": "Fabián Collazo",
+      "actors": [
+        "Cristina Velázquez"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 21:00",
+        "Viernes 17 de Abril 21:00",
+        "Viernes 24 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "32437",
+      "title": "Edipo en Ezeiza",
+      "description": "En los restos fragmentados de un paisaje nacional que muta a cada momento, una familia se somete a feroces interrogatorios para descubrir al enemigo infiltrado. Padre, madre e hijo: versiones incompletas de un proyecto colectivo frustrado, atrapados en un picnic eterno desde Ezeiza hasta hoy. Bajo un manto celeste y blanco que ya no une, sino que confunde y aprieta, la locura familiar se vuelve costumbre. Una comedia oscura que reflexiona sobre la persecución, la identidad y el miedo que se cocina en casa. Funciones: viernes 10, 17 y 24 de abril 20:30 horas - Teatro El Galpón Sala Cero (Av. 18 de Julio 1618).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "El Galpón - Sala Cero",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32437",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/39253.jpg",
+      "director": "Micaela Larrocca",
+      "actors": [
+        "Martina Ferrería",
+        "Mauricio Ripoll",
+        "Tomás de Urquiza"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 20:30",
+        "Viernes 17 de Abril 20:30",
+        "Viernes 24 de Abril 20:30"
+      ]
+    },
+    {
+      "id": "32981",
+      "title": "Efectos secundarios",
+      "description": "Efectos secundarios es un espectáculo de magia y humor donde nada es lo que parece. Gabriel y Mathías, dos magos con estilos tan distintos como complementarios, combinan ilusiones impactantes con situaciones hilarantes. Un show para sorprenderse y salir con la duda de si todo fue real… o pura magia. Funciones: domingos 12, 19 y 26 de abril 18:00 horas - Alejandría Café de las Artes (Gaboto 1384).",
+      "date": "2026-04-12T20:00:00-03:00",
+      "venue": "Alejandría Café de las Artes",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32981",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40505.jpg",
+      "actors": [
+        "Mathías Cuña",
+        "Gabriel Rodríguez"
+      ],
+      "schedules": [
+        "Domingo 12 de Abril 18:00",
+        "Domingo 19 de Abril 18:00",
+        "Domingo 26 de Abril 18:00"
+      ]
+    },
+    {
+      "id": "32794",
+      "title": "El Bataraz",
+      "description": "Vuelve el unipersonal basado en la novela El Bataraz de Mauricio Rosencof, definida como “Memorias del calabozo” dentro de la cabeza de un preso. En la soledad de una celda de escasas dimensiones, el hombre necesita compañía, y le autorizan una: la de un gallo. En palabras del propio autor: “En este preso están todos los presos”. Rosencof, junto con Joaquín Doldán, adaptaron esta historia al teatro. Agustín Camacho da vida a este “diario sobre la soledad, la salud mental, la tortura y la dignidad”. Funciones: miércoles de abril 20:30 horas - Teatro El Galpón Sala Cero (Av. 18 de Julio 1618).",
+      "date": "2026-04-08T20:00:00-03:00",
+      "venue": "El Galpón - Sala Cero",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32794",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40583.jpg",
+      "director": "Joaquín Doldán",
+      "actors": [
+        "Agustín Camacho"
+      ],
+      "schedules": [
+        "Miércoles 8 de Abril 20:30",
+        "Miércoles 15 de Abril 20:30",
+        "Miércoles 22 de Abril 20:30",
+        "Miércoles 29 de Abril 20:30"
+      ]
+    },
+    {
+      "id": "32880",
+      "title": "El banquete de Afrodita",
+      "description": "El tiempo, que todo lo transforma, no siempre consigue cambiar los sentimientos. Cincuenta años después del certamen de belleza que las coronó, las finalistas de Miss Uruguay se reúnen para revivir aquella noche mágica, reeditando viejas rencillas. ¿Es la belleza un valor universal? ¿Perderías la cabeza por llevar una corona? ¿Se puede ser infeliz siendo Miss Simpatía? Más preguntas como éstas y todas las respuestas, en una noche llena de recuerdos y revelaciones. Funciones: viernes 21:00 horas - Teatro La Candela (José Ellauri 308).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Teatro de la Candela",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32880",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40356.jpg",
+      "director": "María Varela",
+      "actors": [
+        "Gloria Demassi",
+        "Elena Brancatti",
+        "Celeste Villagrán",
+        "Pelusa Vidal",
+        "Elsa Mastrángelo",
+        "Mario Erramuspe",
+        "Tefi Crocce"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 21:00",
+        "Viernes 17 de Abril 21:00",
+        "Viernes 24 de Abril 21:00",
+        "Viernes 8 de Mayo 21:00",
+        "Viernes 15 de Mayo 21:00",
+        "Viernes 22 de Mayo 21:00",
+        "Viernes 29 de Mayo 21:00"
+      ]
+    },
+    {
+      "id": "33637",
+      "title": "El horizonte de sucesos",
+      "description": "En una casa que devora la memoria, cuatro personajes se encuentran sin saber que tal vez, nunca puedan volver a salir. La obra busca el límite donde el trauma familiar se convierte en un fenómeno físico. En este escenario, una madre y una hija habitan realidades distorsionadas, convencidas cada una de la muerte de la otra. El único puente con la verdad son las fotos antiguas. Sin embargo, el olvido en esta casa no es un error de la naturaleza, sino un mecanismo para ocultar un hecho atroz ocurrido hace mucho tiempo. El \"horizonte de sucesos\" es ese umbral inconfesable donde la verdad fue sepultada y la realidad decidió colapsar para proteger o condenar a sus protagonistas. Con la llegada de un hombre que busca alquilar un cuarto y un joven religioso, las piezas de este juego sin sentido comienzan a chocar, amenazando con revelar aquello que la casa intenta, desesperadamente, ocultar. Funciones: a partir del 11 de abril, sábados 21:00 horas y domingos 19:00 horas - La Escena Sala (Av.Gral Rivera 2477).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "La Escena",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33637",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40597.jpg",
+      "director": "Daniel Calegari",
+      "actors": [
+        "Valeria Martínez Eguizabal",
+        "Anahí Undarzón",
+        "Juan Pincelli",
+        "Mauro Mónico"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Domingo 12 de Abril 19:00",
+        "Sábado 18 de Abril 21:00",
+        "Domingo 19 de Abril 19:00",
+        "Sábado 25 de Abril 21:00",
+        "Domingo 26 de Abril 19:00",
+        "Sábado 2 de Mayo 21:00",
+        "Domingo 3 de Mayo 19:00"
+      ]
+    },
+    {
+      "id": "28272",
+      "title": "El oro de los monos",
+      "description": "Fernanda es una mujer casada, elegante y carismática, que contrata a Adrián, un tipo misterioso, seductor, ex-actor porno. Esta vez ella solo quiere hablar. Y hablar es más caro. Un apartamento. Una historia que se convierte en un animal feroz, un animal que crece a medida que se van descubriendo las intenciones secretas de Fernanda, que ruge entre la verdad vedada, el sexo brutal, la violencia y la magia. Un regalo a punto de desperdiciarse sin remedio, como el oro de los monos. Funciones: sábados de abril y viernes de mayo 21:30 horas. Arteatro (Canelones 1136).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Arteatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?28272",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40553.jpg",
+      "director": "Roberto Fernández",
+      "actors": [
+        "Leticia Rodríguez Conde",
+        "Daniel Da Rosa",
+        "Luca Vilardo",
+        "Camila Cantele"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:30",
+        "Sábado 18 de Abril 21:30",
+        "Sábado 25 de Abril 21:30",
+        "Viernes 8 de Mayo 21:30",
+        "Viernes 15 de Mayo 21:30",
+        "Viernes 22 de Mayo 21:30",
+        "Viernes 29 de Mayo 21:30"
+      ]
+    },
+    {
+      "id": "29225",
+      "title": "El pozo de aire",
+      "description": "Una “chica” de casi 40 desafía los mandatos sociales, una inmigrante sobrevive en el tránsito como delivery para mantener a los suyos en el exterior, una incipiente tarotista explora las historias de sus vecinas, otra milita para que el portero humano que las conoce de chiquitas no sea reemplazado por un tótem mientras que una mujer divorciada que se lleva muy bien con su ex, hace fuerza para entrar a una aplicación de citas. Una obra sobre la convivencia ciudadana. Funciones: domingos 12, 19 y 26 de abril a las 19:00 horas - La Gringa Teatro (Galería de las Américas, 18 de julio 1236)",
+      "date": "2026-04-12T20:00:00-03:00",
+      "venue": "La Gringa Teatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?29225",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40456.jpg",
+      "director": "Alicia Garateguy",
+      "actors": [
+        "Noelia Campo",
+        "Leonor Svarcas",
+        "Amparo Zunin",
+        "Cecilia Sánchez",
+        "Adriana Trápani"
+      ],
+      "schedules": [
+        "Domingo 12 de Abril 19:00",
+        "Domingo 19 de Abril 19:00",
+        "Domingo 26 de Abril 19:00"
+      ]
+    },
+    {
+      "id": "32694",
+      "title": "El silencio de las flores",
+      "description": "Una exploración acerca de las vidas interconectadas de tres generaciones de mujeres, una reflexión profunda sobre la herencia familiar, la identidad femenina y los desafíos de la vida moderna. Funciones: viernes 10 y 17 de abri 21:00 horas - La Huella (Carlos Quijano 1216 ).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Espacio La Huella",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32694",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40602.jpg",
+      "director": "Laura Viojo",
+      "actors": [
+        "Alejandra Aceredo",
+        "Stella Marys Cuña",
+        "Valeria García",
+        "Emiliano Castro Martínez"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 21:00",
+        "Viernes 17 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "33508",
+      "title": "El síndrome de Stendhal",
+      "description": "Siguiendo la línea de autoficción en la cual el dramaturgo franco-uruguayo Sergio Blanco viene incursionando desde hace ya varios años, su último texto teatral El síndrome de Stendhal es una pieza que aborda el tema del famoso síndrome descubierto en los años setenta por la psiquiatra y psicoanalista italiana Graziella Magherini, y que consiste en toda una serie de trastornos que pueden presentar algunas personas luego de haber visto una obra de arte. Por la Comedia Nacional. Funciones: martes a sábados 20:30 - domingos 18:30 horas - Sala Zavala Muniz (Teatro Solís).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "Sala Zavala Muniz - Teatro Solís",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33508",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40430.jpg",
+      "director": "Sergio Blanco",
+      "actors": [
+        "Roxana Blanco",
+        "Mauricio Chiessa",
+        "Pablo Musetti",
+        "Stefanie Neukirch",
+        "Gustavo Saffores"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:30",
+        "Domingo 5 de Abril 18:30",
+        "Martes 7 de Abril 20:30",
+        "Miércoles 8 de Abril 20:30",
+        "Jueves 9 de Abril 20:30",
+        "Viernes 10 de Abril 20:30",
+        "Sábado 11 de Abril 20:30",
+        "Domingo 12 de Abril 18:30",
+        "Martes 14 de Abril 20:30",
+        "Miércoles 15 de Abril 20:30",
+        "Jueves 16 de Abril 20:30",
+        "Viernes 17 de Abril 20:30",
+        "Sábado 18 de Abril 20:30",
+        "Domingo 19 de Abril 18:30"
+      ]
+    },
+    {
+      "id": "29096",
+      "title": "En espera",
+      "description": "Tomás trabaja en un callcenter, vive entre jefes insoportables, clientes hostiles y una vida que parece siempre estar “en espera”. Cuando cree que algo empieza a mejorar, un accidente lo deja en la sala de espera del cielo. Pero ni siquiera la muerte garantiza descanso. En un más allá dominado por reglamentos, recortes y burocracia eterna, Tomás descubre una verdad tan absurda como demoledora: el sistema no termina con la vida… solo cambia de oficina. En espera es una comedia negra que expone la precariedad, la rutina y la frustración de toda una generación. Funciones: viernes de mayo 20:00 horas - Espacio Finisterre (Pablo de María 916).",
+      "date": "2026-05-08T20:00:00-03:00",
+      "venue": "Espacio Finisterre 916",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?29096",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40457.jpg",
+      "director": "Juan Rodríguez",
+      "actors": [
+        "Pablo Palacios",
+        "Juan Rodríguez",
+        "Jerónimo Ferraz-Leite",
+        "Florencia Schiavone",
+        "Cristian Taddeo"
+      ],
+      "schedules": [
+        "Viernes 8 de Mayo 20:00",
+        "Viernes 15 de Mayo 20:00",
+        "Viernes 22 de Mayo 20:00",
+        "Viernes 29 de Mayo 20:00"
+      ]
+    },
+    {
+      "id": "31750",
+      "title": "Entre ella y yo",
+      "description": "Una comedia delirante, cargada de humor y situaciones radicales que se generan en la cabeza de sus protagonistas, Diego y Valeria, mientras esperan el resultado de un test de embarazo. Un hijo. Un sueño. Una pesadilla. Durante los cinco minutos de espera por un resultado, los protagonistas vivirán toda una vida de situaciones delirantes, llenas de risa y de incómodos silencios. Funciones: sábados 21:00 horas - Teatro del Anglo Sala 1 (San José 1426).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Teatro del Anglo",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?31750",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/38361.jpg",
+      "director": "Juan Luis Granato",
+      "actors": [
+        "Leo Pacella",
+        "Danna Liberman"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Sábado 18 de Abril 21:00",
+        "Sábado 25 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "31988",
+      "title": "Experiencia Dalia Gutmann",
+      "description": "Fiel a su estilo alocado, Dalia Gutmann cuenta las vivencias de una ex adolescente de los 90 que se convirtió en una señora perimenopáusica, madre de dos, en pareja hace mil aunque ya no se use, que se asume cambiante, dudosa, histérica, impuntual, terca y todas esas cosas le complican la vida pero intenta convertir en comedia. Su habilidad para conectar con la audiencia logra que muchas mujeres se sientan identificadas y acompañadas, y que los hombres comprendan un poco más nuestra vida cotidiana (aunque a veces puedan irse más confundidos de lo que entraron). Función: jueves 7 de mayo 20:00 horas - Teatro El Galpón (Av. 18 de Julio 1618 ).",
+      "date": "2026-05-07T20:00:00-03:00",
+      "venue": "El Galpón - Sala César Campodónico",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?31988",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40506.jpg",
+      "director": "Mariela Asensio",
+      "actors": [
+        "Dalia Gutmann"
+      ],
+      "schedules": [
+        "Jueves 7 de Mayo 20:00"
+      ]
+    },
+    {
+      "id": "33605",
+      "title": "Fernando Sanjiao \"Quemado\"",
+      "description": "Risas que apagan cualquier incendio cotidiano. Fernando Sanjiao está quemado, habla de obsesiones, ansiedades y prende fuego el escenario de El Galpón para poder reírse de todo eso que nos preocupa. Interacciones e invitados sorpresa, con uno de los referentes del stand up de Argentina. Única función: viernes 10 de abril, 20:00 horas. Teatro El Galpón - Sala Atahualpa (Av. 18 de Julio 1618).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "El Galpón - Sala Atahualpa",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33605",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40545.jpg",
+      "schedules": [
+        "Viernes 10 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "33554",
+      "title": "Fixión",
+      "description": "Tres personajes habitan un territorio de bordes difusos. Bruna, una novelista obsesionada con la traición; Alan, un hombre que busca en la biología la justificación de todo comportamiento humano; y una investigadora privada que sostiene que los vínculos sobreviven gracias a las mentiras. Fixión es un thriller que juega la intimidad a través del número tres. En este juego, los espacios y los deseos se contaminan, revelando que entre lo que se dice y lo que se calla, siempre hay un tercero dispuesto a cambiarlo todo. ¿Qué pasa cuando la curiosidad nos obliga a comprobar lo que más tememos saber? Una obra sobre la infidelidad, el morbo del espionaje y la ficción como única verdad útil. Texto galardonado con la mención en el Premio Onetti 2023. Funciones: sábados y domingos 21:00 horas del 11 de abril al 3 de mayo - Espacio Palermo (Isla de Flores 1631).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Espacio Palermo",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33554",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40473.jpg",
+      "director": "Agustín Urrutia",
+      "actors": [
+        "Victoria Natero",
+        "Mariel Lazzo",
+        "Pedro Porciúncula"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Domingo 12 de Abril 21:00",
+        "Sábado 18 de Abril 21:00",
+        "Domingo 19 de Abril 21:00",
+        "Sábado 25 de Abril 21:00",
+        "Domingo 26 de Abril 21:00",
+        "Sábado 2 de Mayo 21:00",
+        "Domingo 3 de Mayo 21:00"
+      ]
+    },
+    {
+      "id": "32512",
+      "title": "Hasta aquí hemos llegado",
+      "description": "Tres guionistas con una larga trayectoria de dislates presentan un espectáculo donde el humor, la música y el dibujo no dicen presente, pero están. Un show de despedida de dudosa fiabilidad, tanto así que pasaron los de Conexión Ganadera y les pareció una estafa demasiado grande. Funciones: sábados 11, 18 y 25 de abril 20:45 horas - Teatro Undermovie (Montevideo Shopping, Av. Luis Alberto de Herrera 1290 ).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "UnderMovie",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32512",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40551.jpg",
+      "actors": [
+        "Martín Mazzella",
+        "Fernando Schmidt",
+        "Gonzalo Eyherabide"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 20:45",
+        "Sábado 18 de Abril 20:45",
+        "Sábado 25 de Abril 20:45"
+      ]
+    },
+    {
+      "id": "32497",
+      "title": "Julieta sin Romeo",
+      "description": "¿Qué pasaría si Julieta despertara sola en su tumba y descubriera que la tragedia aún no terminó… pero tampoco empezó del todo? ¿Y si la famosa carta nunca hubiera llegado a destino? ¿Y si lo que viene después no fuera la muerte… sino un nuevo principio? En Julieta sin Romeo, el drama clásico da inicio a una comedia absurda y desbordada, donde dos intérpretes encarnan a una multitud de personajes que entran y salen del relato. A través del humor, el clown y la parodia grotesca, la obra cuestiona las versiones heredadas del amor, la muerte, la familia y los finales escritos de antemano. Porque cuando el plan sale mal, lo que aparece no es el fin... sino la posibilidad de empezar otra historia. Funciones: domingos 12 y 19 de abril 20:00 horas - Espacio La Huella (Carlos Quijano 1216).",
+      "date": "2026-04-12T20:00:00-03:00",
+      "venue": "Espacio La Huella",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32497",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40516.jpg",
+      "director": "Colectivo La Nancy Dupla",
+      "actors": [
+        "Chris Bur",
+        "Cathy Dalva"
+      ],
+      "schedules": [
+        "Domingo 12 de Abril 20:00",
+        "Domingo 19 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "33579",
+      "title": "La muñeca de trapo",
+      "description": "Clara, psicoanalista. Mara, su paciente. Sesiones de terapia que comienzan como cualquier otra: preguntas, silencios y recuerdos. A medida que la conversación avanza, la relación entre ambas empieza a tensarse y el encuentro toma un rumbo inesperado. El pasado comienza a emerger, poniendo en evidencia una historia atravesada por el silencio, la negación y la pérdida. Una muñeca de trapo que abre paso a una verdad que había permanecido oculta durante años. ¿Es posible reconstruir algo cuando la infancia fue incendiada? Funciones: viernes del 17 de abril al 12 de junio 20:00 horas - Arteatro (Canelones 1136).",
+      "date": "2026-04-17T20:00:00-03:00",
+      "venue": "Arteatro",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33579",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40507.jpg",
+      "director": "Fabián Soneira",
+      "actors": [
+        "Cecilia Ruggeri",
+        "Lily Dos Santos"
+      ],
+      "schedules": [
+        "Viernes 17 de Abril 20:00",
+        "Viernes 24 de Abril 20:00",
+        "Viernes 8 de Mayo 20:00",
+        "Viernes 15 de Mayo 20:00",
+        "Viernes 22 de Mayo 20:00",
+        "Viernes 29 de Mayo 20:00",
+        "Viernes 5 de Junio 20:00",
+        "Viernes 12 de Junio 20:00"
+      ]
+    },
+    {
+      "id": "33585",
+      "title": "La noche de los espíritus",
+      "description": "En lo alto de un cerro, lejos de la ciudad, un excéntrico investigador de fenómenos paranormales recibe a dos jóvenes estudiantes de cine dispuestas a registrar su gran descubrimiento: la conexión entre el consumo ritual de cannabis y la manifestación de espíritus. Lo que comienza como un experimento casi documental, pronto deriva en una noche caótica, atravesada por risas incómodas, tensiones crecientes y apariciones cada vez más inquietantes de fantasmas que empiezan a reclamar asuntos pendientes. La noche de los espíritus explora la culpa, el duelo y la necesidad humana de creer que aún es posible hablar con quienes ya no están. Funciones: Sábados de abril 20:30 horas - Espacio cultural Las Bóvedas (25 de Agosto 575).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "Espacio Cultural Las Bóvedas",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33585",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40518.jpg",
+      "director": "David Carrizo",
+      "actors": [
+        "Mayra Ibarra",
+        "Maxi Farinasso",
+        "Micaela Laulhe",
+        "Enrique Gayo"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:30",
+        "Sábado 11 de Abril 20:30",
+        "Sábado 18 de Abril 20:30",
+        "Sábado 25 de Abril 20:30"
+      ]
+    },
+    {
+      "id": "26699",
+      "title": "La obra que sale mal",
+      "description": "Un grupo de actores no profesionales estrenan una obra de misterio e intriga en la que no faltan los posibles sospechosos y culpables, el dueño de la casa y el amigo cómplice, el mayordomo y el jardinero. Pero... todo lo que puede salir mal, sale mal, y aún peor, lo que provoca una serie de imprevistos divertidos e hilarantes. Ganadora del Premio Florencio 2022 a Mejor Espectáculo y Dirección de Comedia. Funciones: viernes 21:00 horas - Teatro del Notariado (Guayabo 1729).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Teatro del Notariado",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?26699",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40435.jpg",
+      "director": "Juan Luis Granato",
+      "actors": [
+        "Gastón “Rusito” González",
+        "Alejandro Martínez",
+        "Varina De Cesare",
+        "Mariana Baquet",
+        "Juan Luis Granato",
+        "Javier Mas",
+        "Pablo Isasmendi"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 21:00",
+        "Viernes 17 de Abril 21:00",
+        "Viernes 24 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "33226",
+      "title": "La realiDAT",
+      "description": "La RealiDAT reúne tres personajes de humor —muy distintos entre sí— que, con ironía y ternura, abordan temas profundamente nuestros: la identidad, las relaciones y las contradicciones de la vida moderna. Es una obra concebida para divertir, pero también para generar un encuentro sincero y cercano con el público. Funciones: sábado 11 de abril 20:00 horas - Complejo Cultural Politeama (Tomás Berreta 312, Canelones).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Complejo Cultural Politeama - Canelones",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33226",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40562.jpg",
+      "director": "Moré",
+      "actors": [
+        "Moré"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "33641",
+      "title": "Llegar a una fiesta",
+      "description": "Llegar a una fiesta es una comedia existencial, interpretada y escrita por la actriz Marina Barbera en codireccio´n con Andrea Vegazzi. Un relato epistolar, emerge de la montan~a de abrigos. La criatura mutante, se desplaza. El tiempo en su escondite ha borrado una parte de su memoria. Recuerda. La obra, apoyada en el lenguaje del clown, se desliza en el universo de la gracia trayendo interrogantes sobre la contradiccio´n de pertenecer a un grupo humano, y por momentos, desear huir del mismo. Ser de otra especie, volverse bicho, o planta. Salirse del mapa. Función: jueves 9 de abril 20:00 horas - Teatro El Galpón Sala Atahualpa (Av. 18 de Julio 1618).",
+      "date": "2026-04-09T20:00:00-03:00",
+      "venue": "El Galpón - Sala Atahualpa",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33641",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40601.jpg",
+      "director": "Marina Barbera - Andrea Vegazzi",
+      "actors": [
+        "Marina Barbera"
+      ],
+      "schedules": [
+        "Jueves 9 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "33580",
+      "title": "Los reyes de la risa",
+      "description": "Una comedia sobre dos viejos cómicos que se enfrentan a su pasado, su rivalidad y a la posibilidad de un regreso tan glorioso como caótico. Funciones: sábados 21:00 horas y domingos 19:00 - Teatro Alianza (Paraguay 1217).",
+      "date": "2026-04-18T20:00:00-03:00",
+      "venue": "Teatro Alianza",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33580",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40509.jpg",
+      "director": "Franklin Rodríguez - César Martínez",
+      "actors": [
+        "Franklin Rodríguez",
+        "César Martínez",
+        "Valentina Perera",
+        "Ernesto Guedes"
+      ],
+      "schedules": [
+        "Sábado 18 de Abril 21:00",
+        "Domingo 19 de Abril 19:00",
+        "Sábado 25 de Abril 21:00",
+        "Domingo 26 de Abril 19:00"
+      ]
+    },
+    {
+      "id": "30631",
+      "title": "Mala persona",
+      "description": "Ángel es un ladrón profesional que intenta cambiar de vida con ayuda de su psicóloga. Pero dejar atrás el mundo del crimen resulta más complicado de lo que esperaba. Mala persona es una comedia negra sobre la redención, el amor y los problemas para vincularse. Obra ganadora del Premio Florencio a Mejor Espectáculo y Dirección de Comedia. Funciones: sábados 20:00 horas - Teatro Alianza (Paraguay 1217).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Teatro Alianza",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30631",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/38631.jpg",
+      "director": "Luis Pazos",
+      "actors": [
+        "Ezequiel Núñez",
+        "Paula Lieberman",
+        "Mateo Altez"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 20:00"
+      ]
+    },
+    {
+      "id": "30243",
+      "title": "Mi madre, mi novia y yo",
+      "description": "Esta comedia narra el desarraigo del protagonista y el vínculo del joven con su madre, una mujer de otro tiempo, de modales grotescos y que encuentra en su hijo la figura masculina que perdió con el fallecimiento de su alcohólico y violento esposo. La llegada de la novia de Fernando, que tiene una visión muy diferente y actual de lo que debe ser una mujer, hará que la madre comience una lucha feroz y descarnada para que su hijo la deje. El choque de paradigmas es el punto de partida de esta comedia de enredos costumbrista. Funciones: sábados 21:00 horas - Teatro del Notariado (Guayabo 1729).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Teatro del Notariado",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30243",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40436.jpg",
+      "director": "Juan Luis Granato",
+      "actors": [
+        "Graciela Rodríguez",
+        "Hernán Prieto",
+        "Mariana Baquet"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Sábado 18 de Abril 21:00",
+        "Sábado 25 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "33594",
+      "title": "Mundos",
+      "description": "Mundos reúne a una artista uruguaya con un artista alemán. Juntos ofrecen una obra de teatro poética, que narra el encuentro, a lo largo de una noche, entre un trovador trotamundos y una vieja pescadora vagabunda, en su descampado frente al mar. Esta tragicomedia o comedia dramática, con música en vivo, invita a los espectadores a vivir una experiencia de realismo mágico. Funciones: viernes y sábados 20:30 horas, domingos 18:30 horas, del 11 al 26 de abril.",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Teatro del Museo - Museo Torres García",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33594",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40533.jpg",
+      "director": "Laila Reyes Silberberg",
+      "actors": [
+        "Laila Reyes Silberberg",
+        "Alexander Riedmüller-Rezzani"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 20:30",
+        "Domingo 12 de Abril 18:30",
+        "Viernes 17 de Abril 20:30",
+        "Sábado 18 de Abril 20:30",
+        "Domingo 19 de Abril 18:30",
+        "Viernes 24 de Abril 20:30",
+        "Sábado 25 de Abril 20:30",
+        "Domingo 26 de Abril 18:30"
+      ]
+    },
+    {
+      "id": "33534",
+      "title": "Música de regreso a casa",
+      "description": "Viernes de noche. Una mujer avisa que ya salió de la oficina. Enciende la radio. Maneja. Nunca llega. “Hay noches que no sé si soy yo la que maneja el auto, o si es el auto que me maneja a mí.” Música de regreso a casa transcurre en ese recorrido donde la ruta se vuelve escenario y los pensamientos toman cuerpo. Encuentros inesperados, fantasías postergadas y señales que no siempre sabemos leer aparecen en movimiento. No ofrece respuestas. Invita a permanecer ahí. Funciones: miércoles 18:00 - jueves a sábados 20:00 - domingos 17:00 horas – Sala Verdi (Soriano 914).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "Sala Verdi",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33534",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40446.jpg",
+      "director": "Victoria Vera",
+      "actors": [
+        "Soledad Gilmet",
+        "Leandro Ibero Núñez",
+        "Dulce Elina Marighetti",
+        "Andrés Papaleo",
+        "Jimena Pérez",
+        "Juan Antonio Saraví",
+        "Fernando Vannet",
+        "Elizabeth Vignoli"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:00",
+        "Domingo 5 de Abril 17:00",
+        "Miércoles 8 de Abril 18:00",
+        "Jueves 9 de Abril 20:00",
+        "Viernes 10 de Abril 20:00",
+        "Sábado 11 de Abril 20:00",
+        "Domingo 12 de Abril 17:00",
+        "Miércoles 15 de Abril 18:00",
+        "Jueves 16 de Abril 20:00",
+        "Viernes 17 de Abril 20:00",
+        "Sábado 18 de Abril 20:00",
+        "Domingo 19 de Abril 17:00",
+        "Miércoles 22 de Abril 18:00",
+        "Jueves 23 de Abril 20:00",
+        "Sábado 25 de Abril 20:00",
+        "Domingo 26 de Abril 17:00"
+      ]
+    },
+    {
+      "id": "33614",
+      "title": "No me olvidé de lo tuyo",
+      "description": "Cuatro amigos de la adolescencia y juventud, que integraban un exitoso grupo musical, se vuelven a encontrar 50 años después, reaparecen recuerdos y se suman los recorridos de vida. Aquellos jóvenes rockeros, de pelo largo y pantalones Oxford, se reencuentran con menos pelo, con más panza, en condición de abuelos que bordean los 70 años, generándose situaciones divertidas, que conjugan aquel pasado con la vertiginosa realidad. Funciones: sábados 20:30 y domingos 19:00 horas - Teatro El Galpón Sala Cero (Av. 18 de Julio 1618).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "El Galpón - Sala Cero",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33614",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40559.jpg",
+      "director": "Enrique Vidal",
+      "actors": [
+        "Dante Alfonso",
+        "Juan Kuehr",
+        "Fernando Toja",
+        "Marcos Zarzaj"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:30",
+        "Domingo 5 de Abril 19:00",
+        "Sábado 11 de Abril 20:30",
+        "Domingo 12 de Abril 19:00",
+        "Sábado 18 de Abril 20:30",
+        "Domingo 19 de Abril 19:00",
+        "Sábado 25 de Abril 20:30",
+        "Domingo 26 de Abril 19:00",
+        "Sábado 2 de Mayo 20:30",
+        "Domingo 3 de Mayo 19:00",
+        "Sábado 9 de Mayo 20:30",
+        "Domingo 10 de Mayo 19:00",
+        "Sábado 16 de Mayo 20:30",
+        "Domingo 17 de Mayo 19:00"
+      ]
+    },
+    {
+      "id": "29963",
+      "title": "No sos vos, soy yo",
+      "description": "Un espectáculo de humor que se anima a decir lo que nosotras y nosotros pensamos cuando cruzamos la barrera de los 40 y los 50. ¿Qué nos pasó en el camino? Con la complicidad única de Liliana Enciso, nos sumergimos en un viaje por esa etapa de la vida en la que las prioridades cambian, el cuerpo nos pasa factura y las anécdotas sobran. ¿Qué nos pasa hoy con el deseo?, ¿cómo nos vemos frente al espejo?, ¿cómo entendemos la pareja?. Vení a redescubrirte en un show donde el protagonista sos vos, porque a esta edad ¡nos merecemos reír de nuestra propia historia! Funciones: sábados a partir del 11 de abril 21:30 horas - Alejandría Café de las Artes (Gaboto 1384).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Alejandría Café de las Artes",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?29963",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40565.jpg",
+      "actors": [
+        "Liliana Enciso"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:30",
+        "Sábado 18 de Abril 21:30",
+        "Sábado 25 de Abril 21:30",
+        "Sábado 2 de Mayo 21:30",
+        "Sábado 9 de Mayo 21:30",
+        "Sábado 16 de Mayo 21:30",
+        "Sábado 23 de Mayo 21:30",
+        "Sábado 30 de Mayo 21:30"
+      ]
+    },
+    {
+      "id": "26184",
+      "title": "Onírika (Si dejamos de soñar: morimos)",
+      "description": "Una obra basada en la vida de Emma Goldman. Llegó a Estados Unidos en 1886, a los 16 años, escapando de un matrimonio que su padre le quería imponer. Allí, los sucesos de Chicago cambiarían el rumbo de su vida para siempre y la convertirían en una poderosa agitadora y conferencista anarquista. La coherencia entre sus palabras y sus acciones, su honestidad, su amor a la humanidad y a la libertad hicieron de ella una figura comprometida con la vida, dispuesta a enfrentarse, sin miedo, a todo lo que denigrara a la humanidad. Funciones: Desde el viernes 10, viernes y sábados de abril 21:00 horas - Teatro Victoria (Río Negro 1477 ).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Teatro Victoria",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?26184",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40504.jpg",
+      "director": "Freddy González",
+      "actors": [
+        "Angie Oña"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 21:00",
+        "Sábado 11 de Abril 21:00",
+        "Viernes 17 de Abril 21:00",
+        "Sábado 18 de Abril 21:00",
+        "Viernes 24 de Abril 21:00",
+        "Sábado 25 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "30893",
+      "title": "Pesadillas",
+      "description": "En el transcurso de la obra el misterio se vuelve onírico, se juega con el humor y una dosis de oscuridad, llevándonos sin darnos cuenta hacia la irracionalidad más profunda de la psiquis humana. ¿Qué es una pesadilla y cuál es su origen? No se sabe quién es el protagonista, y al final es la pesadilla misma que todo lo abarca y lo consume. Funciones: viernes 8, 15 y 22 de Mayo 21:00 horas - Asociación Cristiana de Jóvenes (Colonia 1870) - Sala George Williams",
+      "date": "2026-05-08T20:00:00-03:00",
+      "venue": "Asociación Cristiana de Jóvenes",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30893",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/38921.jpg",
+      "director": "Mayra Viazzo",
+      "actors": [
+        "Ignacio G. Cutraro",
+        "Julieta Machado",
+        "Teo Skafar",
+        "Antonella Rebollo",
+        "Cecilia Arrieta",
+        "Bruno Del Puerto",
+        "Lucía Lago",
+        "Daniela Vilaró"
+      ],
+      "schedules": [
+        "Viernes 8 de Mayo 21:00",
+        "Viernes 15 de Mayo 21:00",
+        "Viernes 22 de Mayo 21:00"
+      ]
+    },
+    {
+      "id": "32342",
+      "title": "Plantar bandera",
+      "description": "Tres artistas —Arrumaco, Mama y El Campeón— recorren pueblos, levantando un pequeño escenario a la intemperie. Entre humor, circo criollo y teatro, la obra propone una mirada sobre los mitos fundacionales del Uruguay. Premio Onetti en dramaturgia 2024. Funciones: sábados 20:30 - domingos 19:30 horas del 11 de abril al 3 de mayo - Teatro Alianza (Paraguay 1217).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "Teatro Alianza",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32342",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40487.jpg",
+      "director": "Federico Silva",
+      "actors": [
+        "Carla Moscatelli",
+        "Néstor Guzzini",
+        "Albino Almirón"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 20:30",
+        "Domingo 12 de Abril 19:30",
+        "Sábado 18 de Abril 20:30",
+        "Domingo 19 de Abril 19:30",
+        "Sábado 25 de Abril 20:30",
+        "Domingo 26 de Abril 19:30",
+        "Sábado 2 de Mayo 20:30",
+        "Domingo 3 de Mayo 19:30"
+      ]
+    },
+    {
+      "id": "33590",
+      "title": "Querer querer",
+      "description": "Cuando Jose y Santi intentan entender qué les pasa, se enfrentan con la fragilidad de la memoria y las diferentes versiones que tienen de su historia de amor. Querer querer es una obra actual y humana, con humor íntimo y cotidiano, sobre recordar y reescribir la memoria, y sobre la dificultad y el deseo de seguir queriendo lo que alguna vez quisimos. Funciones: sábados 21:00 horas - La Incorrecta (Gonzalo Ramírez 1595).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "La Incorrecta",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33590",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40526.jpg",
+      "director": "Diego Devincenzi",
+      "actors": [
+        "Malena Urrutia",
+        "Facundo Santo Remedio"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Sábado 18 de Abril 21:00",
+        "Sábado 25 de Abril 21:00",
+        "Sábado 2 de Mayo 21:00",
+        "Sábado 9 de Mayo 21:00",
+        "Sábado 16 de Mayo 21:00",
+        "Sábado 23 de Mayo 21:00",
+        "Sábado 30 de Mayo 21:00"
+      ]
+    },
+    {
+      "id": "5011",
+      "title": "Quién le teme a Italia Fausta?",
+      "description": "A 38 años de su estreno, vuelve esta irreverente y divertida comedia, una obra icónica de nuestro país que permaneció en cartel por más 20 años, marcando un antes y un después en el teatro nacional. Abordando a través del humor temas de género, educación, violencia, salud mental, discriminación, transformismo y más, llegando a representarse por todo Uruguay, Argentina, Paraguay, Venezuela y EEUU. Funciones: domingos de abril 19:30 horas - Teatro del Anglo (Manuel Flores Mora 1426 - ex San José).",
+      "date": "2026-04-12T20:00:00-03:00",
+      "venue": "Teatro del Anglo",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?5011",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40420.jpg",
+      "director": "Omar Varela",
+      "actors": [
+        "Petru Valensky",
+        "Marcelo Galli",
+        "Virginia Méndez"
+      ],
+      "schedules": [
+        "Domingo 12 de Abril 19:30",
+        "Domingo 19 de Abril 19:30",
+        "Domingo 26 de Abril 19:30"
+      ]
+    },
+    {
+      "id": "33607",
+      "title": "Stand up comedy seasons",
+      "description": "Mati Morales celebra sus 9 años haciendo stand up con un ciclo de unipersonales en los que no van a faltar la música, el humor, las anécdotas cosechadas a lo largo del tiempo y los invitados.",
+      "date": "2026-04-09T20:00:00-03:00",
+      "venue": "Ensayo Abierto",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33607",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40547.jpg",
+      "schedules": [
+        "Jueves 9 de Abril 21:00",
+        "Jueves 16 de Abril 21:00",
+        "Jueves 23 de Abril 21:00",
+        "Jueves 30 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "33638",
+      "title": "Terraplanistas",
+      "description": "Un grupo de terraplanistas zarpa desde Ciudad del Cabo con destino a la Antártida para demostrar que la Tierra tiene forma de tortita y que el continente blanco es un muro de hielo que rodea el planeta. Tras un mes de travesía por el Atlántico austral, llegan a las islas Shetland del Sur y toman como rehenes a los investigadores de la base científica española Juan Carlos I, para obtener de ellos las pruebas definitivas de su teoría. Y todo esto, cantando. ¿Qué tan lejos podemos llegar para demostrar algo absurdo? ¿Qué sucede si nuestra identidad se basa en un error de cálculo? Funciones: sábados 21:00 y domingos 19:30 horas - Teatro El Galpón Sala Campodónico (Av. 18 de Julio 1618).",
+      "date": "2026-04-11T20:00:00-03:00",
+      "venue": "El Galpón - Sala César Campodónico",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33638",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40598.jpg",
+      "director": "Santiago Sanguinetti",
+      "actors": [
+        "Pierino Zorzini",
+        "Claudio Lachowicz",
+        "Soledad Lacassy",
+        "Camila Cayota",
+        "Rodrigo Tomé",
+        "Pablo Schol- Batería",
+        "Virginia Álvarez- Bajo",
+        "Sebastián Codoni – Guitarra"
+      ],
+      "schedules": [
+        "Sábado 11 de Abril 21:00",
+        "Domingo 12 de Abril 19:30",
+        "Sábado 18 de Abril 21:00",
+        "Domingo 19 de Abril 19:30",
+        "Sábado 25 de Abril 21:00",
+        "Domingo 26 de Abril 19:30",
+        "Sábado 2 de Mayo 21:00",
+        "Domingo 3 de Mayo 19:30",
+        "Sábado 9 de Mayo 21:00",
+        "Domingo 10 de Mayo 19:30",
+        "Sábado 16 de Mayo 21:00",
+        "Domingo 17 de Mayo 19:30",
+        "Sábado 23 de Mayo 21:00",
+        "Domingo 24 de Mayo 19:30",
+        "Sábado 30 de Mayo 21:00",
+        "Domingo 31 de Mayo 19:30",
+        "Sábado 6 de Junio 21:00",
+        "Domingo 7 de Junio 19:30",
+        "Sábado 13 de Junio 21:00",
+        "Domingo 14 de Junio 19:30"
+      ]
+    },
+    {
+      "id": "32179",
+      "title": "Todos eran mis hijos",
+      "description": "Veinticinco años después de su aclamada puesta original, El Galpón vuelve a enfrentar uno de los textos más contundentes del teatro estadounidense. Todos eran mis hijos es una obra que desgarradora. En el centro: una familia acomodada en la posguerra, una fábrica de piezas aeronáuticas defectuosas, y el precio de una lealtad que termina en tragedia. Joe Keller, el patriarca, encarna el dilema moral de una época: ¿hasta dónde es legítimo proteger el bienestar de los propios cuando eso implica sacrificar a los otros? Funciones: sábados 20:30 - domingos 19:00 horas - Teatro El Galpón (Av. 18 de Julio 1618).",
+      "date": "2026-04-04T20:00:00-03:00",
+      "venue": "El Galpón - Sala Atahualpa",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32179",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40358.jpg",
+      "director": "Anthony Fletcher",
+      "actors": [
+        "Pablo Varrailhón",
+        "Alicia Alfonso",
+        "Andrés Guido",
+        "Soledad Lacassy",
+        "Marina Rodríguez",
+        "Claudio Lachowicz",
+        "Marcos Acuña"
+      ],
+      "schedules": [
+        "Sábado 4 de Abril 20:30",
+        "Domingo 5 de Abril 19:00"
+      ]
+    },
+    {
+      "id": "33578",
+      "title": "Un dios salvaje",
+      "description": "Un niño le pegó a otro en el parque. Los padres de ambos niños deciden reunirse para aclarar la situación y resolverla de manera adulta. Sin embargo, lo que empieza como una charla civilizada desemboca en una disputa entre ambas parejas para, finalmente, convertirse en un todos contra todos. Yasmina Reza escribe una comedia que nos hace reflexionar sobre cómo un simple hecho puede sacar a luz nuestras miserias. Función: viernes 8 de mayo 20:30 horas - Teatro Alianza (Paraguay 1217).",
+      "date": "2026-05-08T20:00:00-03:00",
+      "venue": "Teatro Alianza",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33578",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40503.jpg",
+      "director": "Álvaro Ahunchain",
+      "actors": [
+        "Leonardo Lorenzo",
+        "Noelia Etcheverry",
+        "Carlos Rompani",
+        "Catalina Ferrand"
+      ],
+      "schedules": [
+        "Viernes 8 de Mayo 20:30"
+      ]
+    },
+    {
+      "id": "32161",
+      "title": "Un poco de suerte",
+      "description": "Tres hermanos se encuentran luego de la muerte de su madre. Todo sale a la luz. Secretos, rencores, adicciones y reproches. Tres hermanos que recuerdan a su madre y descubren un triste secreto. Funciones: viernes 20 y 27 de marzo y 10 de abril 21:00 horas - Teatro Alianza (Paraguay 1217).",
+      "date": "2026-04-10T20:00:00-03:00",
+      "venue": "Teatro Alianza",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32161",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40508.jpg",
+      "director": "Fernando Amaral",
+      "actors": [
+        "Graciela Rodríguez",
+        "Adriana Do Reis",
+        "Cecilia Patrón",
+        "Alejandro Martínez"
+      ],
+      "schedules": [
+        "Viernes 10 de Abril 21:00"
+      ]
+    },
+    {
+      "id": "33587",
+      "title": "Vimazoluleka",
+      "description": "Vimazoluleka es una comedia absurda en la que un edificio y sus habitantes pierden completamente el hilo de la realidad. Personajes estrafalarios, situaciones imposibles y un humor que desafía toda lógica. Como si Ionesco se hubiera tomado unos tragos con Chaplin y decidieran hacer teatro juntos. Una comedia donde el caos, el jazz y la locura se convierten en arte. Funciones: viernes 10, 17, 24 y 31 de julio 20:00 y 22:00 horas - Teatro ACJ (Colonia 1870).",
+      "date": "2026-07-10T20:00:00-03:00",
+      "venue": "Asociación Cristiana de Jóvenes",
+      "source": "cartelera.montevideo.com.uy",
+      "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33587",
+      "imageUrl": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musiccat13/40525.jpg",
+      "director": "Andreína Gámez",
+      "actors": [
+        "Juan Manuel Parada",
+        "Andrés Inzaurralde",
+        "Martina Berriel",
+        "Mel Abilleira",
+        "Zaira Pereyra",
+        "Camila Furtado",
+        "Evelyn Farías",
+        "Victor Belo",
+        "Jonathan Lopez",
+        "Ignacio Ubillan",
+        "Karina Martinez",
+        "Jimena Romero",
+        "Bettina Barneche",
+        "Richard Dagnino",
+        "Noelia Rigo",
+        "Paula Abel"
+      ],
+      "schedules": [
+        "Viernes 10 de Julio 20:00 - 22:00",
+        "Viernes 17 de Julio 20:00 - 22:00",
+        "Viernes 24 de Julio 20:00 - 22:00",
+        "Viernes 31 de Julio 20:00 - 22:00"
+      ]
+    },
+    {
+      "id": "2949",
+      "title": "Animales de dios",
+      "description": "Una obra feroz y lúcida sobre la estafa, la fe convertida en mercancía y los mecanismos de domesticación social. Inspirada en un caso real de fraude ganadero en Uruguay, propone un dispositivo escénico en el que realidad, ficción y teatralidad se entrecruzan, involucrando activamente al público.",
+      "date": "2026-05-28T20:30:00-03:00",
+      "venue": "Sala Zavala Muniz",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Animales-de-dios-uc2949",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6591.jpg",
+      "director": "Marianella Morena",
+      "actors": [
+        "Alejandra Artigalas",
+        "María Mendive",
+        "Alfonso Tort",
+        "Carlos Rompani"
+      ],
+      "schedules": [
+        "2026-05-28T20:30:00-03:00",
+        "2026-05-29T20:30:00-03:00",
+        "2026-05-30T20:30:00-03:00",
+        "2026-05-31T19:00:00-03:00"
+      ]
+    },
+    {
+      "id": "2947",
+      "title": "El brote",
+      "description": "A un actor se le desdibujan los límites entre ficción y realidad y comienza a desconfiar de quien parece escribir los acontecimientos de su vida. La escena se convierte en un territorio inestable donde identidad, autoría y destino se ponen en cuestión. El brote indaga en la fragilidad de aquello que creemos propio y formula una pregunta inquietante: ¿qué clase de personaje somos en esta historia?",
+      "date": "2026-07-23T20:00:00-03:00",
+      "venue": "Sala Zavala Muniz",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/El-brote-uc2947",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6589.jpg",
+      "director": "Emiliano Dionisi",
+      "actors": [
+        "Roberto Peloni"
+      ],
+      "schedules": [
+        "2026-07-23T20:00:00-03:00",
+        "2026-07-24T20:00:00-03:00",
+        "2026-07-25T20:00:00-03:00",
+        "2026-07-26T20:00:00-03:00"
+      ]
+    },
+    {
+      "id": "2943",
+      "title": "Kassandra",
+      "description": "Tomando como punto de partida el personaje mítico de Casandra, el dramaturgo franco-uruguayo Sergio Blanco escribe en una lengua que no es la suya un monólogo en el que la heroína troyana, en un precario inglés de migrante contemporánea que vende productos de contrabando, relata su historia y desmitifica su propio mito.",
+      "date": "2026-05-14T20:30:00-03:00",
+      "venue": "Sala Zavala Muniz",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Kassandra-uc2943",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6609.png",
+      "director": "Roxana Blanco",
+      "schedules": [
+        "2026-05-14T20:30:00-03:00",
+        "2026-05-15T20:30:00-03:00",
+        "2026-05-21T20:30:00-03:00",
+        "2026-05-22T20:30:00-03:00",
+        "2026-06-11T20:30:00-03:00",
+        "2026-06-12T20:30:00-03:00",
+        "2026-06-18T20:30:00-03:00",
+        "2026-06-19T20:30:00-03:00"
+      ]
+    },
+    {
+      "id": "2941",
+      "title": "Margaritas en el mar",
+      "description": "De la autora uruguaya Rossana Mutarelli, Premio Nacional de Literatura, es una farsa punzante y atravesada por un humor patético que dialoga con la tradición de Eduardo Pavlovsky y Mauricio Kartun. Dramaturgia, dirección y puesta en escena de Sergio Luján.",
+      "date": "2026-05-09T20:30:00-03:00",
+      "venue": "Sala Zavala Muniz",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Margaritas-en-el-mar-uc2941",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6613.png",
+      "actors": [
+        "Marcel Sawchik",
+        "Fernando Amaral",
+        "Noelia Campo"
+      ],
+      "schedules": [
+        "2026-05-09T20:30:00-03:00",
+        "2026-05-10T20:30:00-03:00",
+        "2026-05-16T20:30:00-03:00",
+        "2026-05-17T20:30:00-03:00",
+        "2026-05-23T20:30:00-03:00",
+        "2026-05-24T20:30:00-03:00"
+      ]
+    },
+    {
+      "id": "2917",
+      "title": "Reikiavik",
+      "description": "Dos actores se reúnen periódicamente en un parque para recrear la histórica partida de ajedrez entre Boris Spassky y Bobby Fischer, disputada en Reikiavik en plena Guerra Fría. Lo que comienza como una repetición minuciosa de movimientos y estrategias se transforma en un ejercicio de memoria y representación.",
+      "date": "2026-06-06T20:00:00-03:00",
+      "venue": "Sala Zavala Muniz",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Reikiavik-uc2917",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6530.jpg",
+      "director": "Mariana Wainstein",
+      "actors": [
+        ":"
+      ],
+      "schedules": [
+        "2026-06-06T20:00:00-03:00",
+        "2026-06-07T20:00:00-03:00",
+        "2026-06-13T20:00:00-03:00",
+        "2026-06-14T20:00:00-03:00",
+        "2026-06-20T20:00:00-03:00",
+        "2026-06-21T20:00:00-03:00"
+      ]
+    },
+    {
+      "id": "2950",
+      "title": "Saraos Uranistas",
+      "description": "Buenos Aires, comienzos del siglo XX. La ciudad se construye y se ordena, delimita lo permitido y lo prohibido. Un médico de la policía federal asiste a un sarao uranista y queda inmerso en un universo que desborda sus categorías. Entre tocados y velos, labiales y facones, emergen figuras que resisten la clasificación: amigas, dicharacheras, delincuentes, lloronas, absurdas, olvidadas e inolvidables. La fantasía irrumpe en el discurso médico, en la organización política y en el relato histórico, y abre la posibilidad de imaginar, desde el pasado, otros futuros",
+      "date": "2026-09-19T20:00:00-03:00",
+      "venue": "Sala Principal",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Saraos-Uranistas-uc2950",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6592.jpg",
+      "director": "Juanse Rausch",
+      "actors": [
+        "Maiamar Abrodos",
+        "Lucía Adúriz Bravo",
+        "Manuel Di Francesco",
+        "Emiliano Figueredo",
+        "Tomás Wicz"
+      ],
+      "schedules": [
+        "2026-09-19T20:00:00-03:00",
+        "2026-09-20T20:00:00-03:00"
+      ]
+    },
+    {
+      "id": "2951",
+      "title": "Sombras por supuesto",
+      "description": "La compañía El Silencio vuelve a reunirse después de obras tan emblemáticas como Algo de Ruido hace, El tiempo todo entero y Fauna. Diez años después, se preguntan cómo se vinculan hoy esos cuerpos y esas voces, si conservan entre sí los lazos que supieron construir o si están llamados a fundar algo nuevo. Sombras, por supuesto propone un ejercicio sobre el lenguaje de las actrices y los actores en el universo del cineasta Rainer Werner Fassbinder, cuya obra ha sido una referencia constante para la compañía: su aire espectral, el ensayo, la traducción y la repetición como modos de dialogar con esa herencia",
+      "date": "2026-11-04T20:00:00-03:00",
+      "venue": "Sala Zavala Muniz",
+      "source": "teatrosolis.org.uy",
+      "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Sombras-por-supuesto-uc2951",
+      "imageUrl": "https://www.teatrosolis.org.uy/imgnoticias/202603/W756_H530/6593.jpg",
+      "actors": [
+        "Esteban Bigliardi",
+        "Esteban Lamothe",
+        "Susana Pampin",
+        "Pilar Gamboa"
+      ],
+      "schedules": [
+        "2026-11-04T20:00:00-03:00",
+        "2026-11-05T20:00:00-03:00",
+        "2026-11-10T20:00:00-03:00",
+        "2026-11-11T20:00:00-03:00"
+      ]
+    }
+  ]
+}
